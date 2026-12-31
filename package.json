@@ -1,0 +1,39 @@
+{
+  "name": "bb-plugin-audio-preview",
+  "version": "0.1.0",
+  "type": "module",
+  "keywords": [
+    "bb-plugin"
+  ],
+  "engines": {
+    "bb": ">=0.52",
+    "bbPluginSdk": ">=0.6.343"
+  },
+  "bb": {
+    "name": "Audio Preview",
+    "description": "Play audio files inside bb, on your phone or desktop, without downloading them.",
+    "branding": {
+      "icon": "Play"
+    },
+    "server": "./server.ts",
+    "app": "./app.tsx"
+  },
+  "dependencies": {
+    "zod": "^4.6.5"
+  },
+  "devDependencies": {
+    "@get-bb/plugin-sdk": "0.6.343",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "typescript": "^5.7.0",
+    "hono": "^4.11.9",
+    "better-sqlite3": "^13.0.3",
+    "@types/better-sqlite3": "^9.6.0",
+    "cron-parser": "^5.5.0"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/koennjb/bb-plugin-audio-preview.git"
+  }
+}
